@@ -1,1 +1,2 @@
-# The App
+User Management System
+A secure web application built with ASP.NET Core 9.0 and Entity Framework Core for managing user accounts and access states. The system leverages ASP.NET Core Identity to handle robust user authentication and enforces database-level consistency through unique indexing. Key features include real-time user blocking, automated session termination for restricted users, and a self-contained deployment architecture.
