@@ -1,0 +1,61 @@
+﻿@model RegisterViewModel
+
+<div class="container-fluid min-vh-100 d-flex align-items-center justify-content-center bg-light py-5">
+    <div class="row justify-content-center w-100">
+        <div class="col-12 col-sm-10 col-md-8 col-lg-6 col-xl-5">
+            <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
+                <!-- Header -->
+                <div class="card-header bg-primary text-white text-center py-4 border-0">
+                    <h3 class="mb-1 fw-bold">Create Account</h3>
+                    <p class="mb-0 small opacity-75">Join the App</p>
+                </div>
+
+                <div class="card-body p-4 p-md-5">
+                    <!-- Back link -->
+                   
+                    <!-- Validation summary -->
+                    <div asp-validation-summary="ModelOnly" class="alert alert-danger mb-4" role="alert"></div>
+
+                    <form asp-action="Register" method="post">
+                        <!-- Full Name -->
+                        <div class="form-floating mb-4">
+                            <input asp-for="FullName" class="form-control" placeholder="Full Name" autofocus />
+                            <label asp-for="FullName">
+                                <i class="bi bi-person me-2"></i>Full Name
+                            </label>
+                            <span asp-validation-for="FullName" class="text-danger small"></span>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="form-floating mb-4">
+                            <input asp-for="Email" class="form-control" type="email" placeholder="name@example.com" />
+                            <label asp-for="Email">
+                                <i class="bi bi-envelope me-2"></i>Email Address
+                            </label>
+                            <span asp-validation-for="Email" class="text-danger small"></span>
+                        </div>
+
+                        <!-- Password -->
+                        <div class="form-floating mb-4">
+                            <input asp-for="Password" class="form-control" type="password" placeholder="Password" />
+                            <label asp-for="Password">
+                                <i class="bi bi-lock me-2"></i>Password
+                            </label>
+                            <span asp-validation-for="Password" class="text-danger small"></span>
+                        </div>
+
+                        <!-- Buttons -->
+                        <div class="d-grid gap-3 mt-5">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill fw-semibold shadow-sm">
+                                Register
+                            </button>
+                            <a asp-action="Login" class="btn btn-outline-secondary btn-lg rounded-pill">
+                                Cancel
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
